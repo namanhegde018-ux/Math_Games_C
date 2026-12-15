@@ -1,7 +1,7 @@
 // OM
 
-#ifndef MAGIC_BOARD_ARRAY_H
-#define MAGIC_BOARD_ARRAY_H
+#ifndef MAGIC_BOARD_H
+#define MAGIC_BOARD_H
 
 #include <stdio.h>
 #include <string.h>
