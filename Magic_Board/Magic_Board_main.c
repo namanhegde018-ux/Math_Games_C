@@ -1,9 +1,14 @@
 // OM
+//
+// Narayana Pandita, a Indian Mathematician, introduced magic board concept in his book
+// GANITA KOUMUDI
+// Turagagathi algorithm for odd X odd matrix
+// SamputaVidhi algorithm for doubly-even X doubly-even matrix
+// Vishamagarbha-Sutra alogorithm for singly-even X singly-even matrix
 
 #include <stdio.h>
-#include <string.h>
 #include <stdlib.h>
-#include "Magic_Board_array.h"
+#include "Magic_Board.h"
 
 int main()
 {

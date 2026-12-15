@@ -1,6 +1,7 @@
 // OM
 
-#include "Magic_Board_array.h"
+
+#include "Magic_Board.h"
 
 void swap(int *ptr1, int *ptr2)
 {
@@ -11,6 +12,8 @@ void swap(int *ptr1, int *ptr2)
 }
 
 // TURAGAGATI Algorithm
+// {Turaga = Knight
+// it fills the board using knights movement}
 
 void odd_numbers(int n, int (*ptr)[n])
 {
@@ -50,6 +53,8 @@ void odd_numbers(int n, int (*ptr)[n])
 }
 
 // SAMPUTAVIDHI Algorithm
+// {chadaka = cover
+// chadya = to be covered.}
 
 void doubly_even(int n, int (*ptr)[n])
 {
@@ -150,6 +155,7 @@ void doubly_even(int n, int (*ptr)[n])
 }
 
 // VISHAMAGARBHA SUTRA
+// {Uses swapping method.}
 
 void singly_even(int n, int (*ptr)[n])
 {
@@ -320,6 +326,8 @@ void fill_board(int n, int (*ptr)[n])
     }
 }
 
+// Prints Board to Std Out
+
 void print_board(int n, int (*ptr)[n])
 {
     for (int i = 0; i < n; i++)
@@ -335,6 +343,8 @@ void print_board(int n, int (*ptr)[n])
     int sum = n * ((n * n) + 1) / 2;
     printf("Sum = %d\n\n", sum);
 }
+
+// Check's Whether the constructed Board is Correct or Not
 
 bool is_magic_square(int n, int (*board)[n])
 {
